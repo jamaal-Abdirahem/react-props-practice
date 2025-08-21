@@ -13,21 +13,6 @@ function App() {
     },
   ];
   return (
-    // changed: THIS IS OLD WAY OF DOING IT
-    // <div>
-    //   <Profile
-    //     name={"jamal"}
-    //     description={
-    //       "I am a passionate web developer in training, exploring modern technologies step by step."
-    //     }
-    //   />
-    //   <Profile
-    //     name={"Ali"}
-    //     description={
-    //       "I am a passionate web developer in training, exploring modern technologies step by step."
-    //     }
-    //   />
-    // </div>
     <div>
       {profiles.map((profile, index) => (
         <Profile
